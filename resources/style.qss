@@ -1,0 +1,294 @@
+/* ==================== Snake Game - Style QSS ==================== */
+/* Thème sombre moderne inspiré de Tailwind CSS */
+
+/* ==================== Global ==================== */
+QWidget {
+    background-color: #0f172a;
+    color: #f1f5f9;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    font-size: 14px;
+}
+
+QMainWindow {
+    background-color: #0f172a;
+}
+
+/* ==================== Labels ==================== */
+QLabel {
+    color: #f1f5f9;
+    background: transparent;
+}
+
+QLabel#label_title {
+    color: #4ade80;
+    font-size: 32px;
+    font-weight: bold;
+    padding: 20px;
+}
+
+QLabel#label_subtitle {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+QLabel#label_error {
+    color: #f87171;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+QLabel#label_player {
+    color: #a5b4fc;
+    font-size: 14px;
+}
+
+QLabel#label_score {
+    color: #4ade80;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+QLabel#label_level {
+    color: #facc15;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+QLabel#label_instructions {
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* ==================== Buttons ==================== */
+QPushButton {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+QPushButton:hover {
+    background-color: #2563eb;
+    border: 1px solid #60a5fa;
+}
+
+QPushButton:pressed {
+    background-color: #1d4ed8;
+    padding-top: 15px;
+    padding-bottom: 13px;
+}
+
+QPushButton:disabled {
+    background-color: #334155;
+    color: #64748b;
+}
+
+/* Bouton Jouer - Vert */
+QPushButton#btn_play {
+    background-color: #22c55e;
+    font-size: 18px;
+}
+
+QPushButton#btn_play:hover {
+    background-color: #16a34a;
+    border: 1px solid #4ade80;
+}
+
+/* Bouton Leaderboard - Violet */
+QPushButton#btn_leaderboard {
+    background-color: #8b5cf6;
+}
+
+QPushButton#btn_leaderboard:hover {
+    background-color: #7c3aed;
+    border: 1px solid #a78bfa;
+}
+
+/* Bouton Retour - Gris */
+QPushButton#btn_back {
+    background-color: #475569;
+}
+
+QPushButton#btn_back:hover {
+    background-color: #334155;
+}
+
+/* Bouton Pause - Orange */
+QPushButton#btn_pause {
+    background-color: #f97316;
+}
+
+QPushButton#btn_pause:hover {
+    background-color: #ea580c;
+}
+
+/* Bouton Rejouer - Cyan */
+QPushButton#btn_restart {
+    background-color: #06b6d4;
+}
+
+QPushButton#btn_restart:hover {
+    background-color: #0891b2;
+}
+
+/* Bouton Actualiser - Indigo */
+QPushButton#btn_refresh {
+    background-color: #6366f1;
+}
+
+QPushButton#btn_refresh:hover {
+    background-color: #4f46e5;
+}
+
+/* ==================== Input ==================== */
+QLineEdit {
+    background-color: #1e293b;
+    border: 2px solid #334155;
+    border-radius: 10px;
+    padding: 12px 18px;
+    color: #f1f5f9;
+    font-size: 16px;
+    selection-background-color: #3b82f6;
+}
+
+QLineEdit:focus {
+    border-color: #3b82f6;
+    background-color: #1e293b;
+}
+
+QLineEdit:hover {
+    border-color: #475569;
+}
+
+/* ==================== Table ==================== */
+QTableWidget {
+    background-color: #1e293b;
+    border: 2px solid #334155;
+    border-radius: 10px;
+    gridline-color: #334155;
+    selection-background-color: #3b82f6;
+}
+
+QTableWidget::item {
+    padding: 10px 8px;
+    border-bottom: 1px solid #334155;
+}
+
+QTableWidget::item:selected {
+    background-color: #3b82f6;
+    color: white;
+}
+
+QTableWidget::item:hover {
+    background-color: #334155;
+}
+
+QHeaderView::section {
+    background-color: #1e293b;
+    color: #94a3b8;
+    padding: 12px 8px;
+    border: none;
+    border-bottom: 2px solid #4ade80;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+QTableWidget::item:alternate {
+    background-color: #0f172a;
+}
+
+QTableCornerButton::section {
+    background-color: #1e293b;
+    border: none;
+}
+
+/* ==================== Scrollbar ==================== */
+QScrollBar:vertical {
+    background-color: #1e293b;
+    width: 10px;
+    border-radius: 5px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #475569;
+    border-radius: 5px;
+    min-height: 30px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #64748b;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+    background: none;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+QScrollBar:horizontal {
+    background-color: #1e293b;
+    height: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #475569;
+    border-radius: 5px;
+    min-width: 30px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #64748b;
+}
+
+/* ==================== Game Area ==================== */
+QFrame#game_area {
+    background-color: #0f172a;
+    border: 3px solid #4ade80;
+    border-radius: 8px;
+}
+
+/* ==================== Message Box ==================== */
+QMessageBox {
+    background-color: #1e293b;
+}
+
+QMessageBox QLabel {
+    color: #f1f5f9;
+    font-size: 14px;
+    padding: 10px;
+}
+
+QMessageBox QPushButton {
+    min-width: 100px;
+    padding: 10px 20px;
+}
+
+/* ==================== Tool Tips ==================== */
+QToolTip {
+    background-color: #1e293b;
+    color: #f1f5f9;
+    border: 1px solid #4ade80;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+/* ==================== Animations avec focus ==================== */
+QLineEdit:focus,
+QPushButton:focus,
+QTableWidget:focus {
+    outline: none;
+}
